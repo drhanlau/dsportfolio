@@ -1,0 +1,266 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>LensCraft | Professional Photography Portfolio</title>
+    <meta name="description" content="A stunning portfolio showcasing professional photography across portraits, landscapes, and events.">
+    <!-- Open Graph / Social Media Meta Tags -->
+    <meta property="og:title" content="LensCraft | Professional Photography Portfolio">
+    <meta property="og:description" content="A stunning portfolio showcasing professional photography across portraits, landscapes, and events.">
+    <meta property="og:image" content="https://images.unsplash.com/photo-1506905925346-21bda4d32df4?ixlib=rb-4.0.3&auto=format&fit=crop&w=1200&q=80">
+    <meta property="og:url" content="https://lenscraft.example.com">
+    <meta property="og:type" content="website">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:creator" content="@lenscraft">
+    <meta name="theme-color" content="#d4a574">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" integrity="sha512-iecdLmaskl7CVkqkXNQ/ZH/XLlvWZOJyj7Yy7tcenmpD1ypASozpmT/E0iPtmFIB46ZmdtAc9eNBvH0H/ZpiBw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Playfair+Display:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <link rel="icon" type="image/x-icon" href="assets/favicon.ico">
+</head>
+<body>
+    <!-- Skip to main content for accessibility -->
+    <a href="#main-content" class="skip-link">Skip to main content</a>
+
+    <!-- Header & Navigation -->
+    <header class="header">
+        <div class="container">
+            <a href="#" class="logo">LensCraft</a>
+            <nav class="nav">
+                <button class="nav-toggle" aria-label="Toggle navigation menu">
+                    <i class="fas fa-bars"></i>
+                </button>
+                <ul class="nav-list">
+                    <li><a href="#home" class="nav-link active" aria-current="page">Home</a></li>
+                    <li><a href="#gallery" class="nav-link">Gallery</a></li>
+                    <li><a href="#about" class="nav-link">About</a></li>
+                    <li><a href="#contact" class="nav-link">Contact</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="hero-overlay">
+            <div class="container">
+                <h1 class="hero-title">Capture the <span class="highlight">Extraordinary</span></h1>
+                <p class="hero-subtitle">Professional photography for portraits, landscapes, and special moments. Let’s create something beautiful together.</p>
+                <a href="#gallery" class="btn btn-primary">View Gallery</a>
+                <a href="#contact" class="btn btn-secondary">Book a Session</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Gallery Section -->
+    <main id="main-content">
+        <section id="gallery" class="gallery-section">
+            <div class="container">
+                <h2 class="section-title">Featured Work</h2>
+                <p class="section-subtitle">Explore my latest projects across different categories.</p>
+
+                <!-- Filter Buttons -->
+                <div class="filter-buttons">
+                    <button class="filter-btn active" data-filter="all">All</button>
+                    <button class="filter-btn" data-filter="portrait">Portraits</button>
+                    <button class="filter-btn" data-filter="landscape">Landscapes</button>
+                    <button class="filter-btn" data-filter="wedding">Wedding</button>
+                    <button class="filter-btn" data-filter="urban">Urban</button>
+                </div>
+
+                <!-- Gallery Grid -->
+                <div class="gallery-grid">
+                    <!-- Each item has a data-category attribute for filtering -->
+                    <div class="gallery-item" data-category="portrait">
+                        <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80" alt="Portrait of a woman with natural light" loading="lazy">
+                        <div class="gallery-overlay">
+                            <h3>Portrait Series</h3>
+                            <p>Natural light portrait</p>
+                        </div>
+                    </div>
+                    <div class="gallery-item" data-category="landscape">
+                        <img src="https://images.unsplash.com/photo-1506744038136-46273834b3fb?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80" alt="Mountain landscape at sunset" loading="lazy">
+                        <div class="gallery-overlay">
+                            <h3>Mountain Sunset</h3>
+                            <p>Landscape photography</p>
+                        </div>
+                    </div>
+                    <div class="gallery-item" data-category="wedding">
+                        <img src="https://images.unsplash.com/photo-1511285560929-80b456fea0bc?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80" alt="Wedding couple holding hands" loading="lazy">
+                        <div class="gallery-overlay">
+                            <h3>Wedding Day</h3>
+                            <p>Emotional moments</p>
+                        </div>
+                    </div>
+                    <div class="gallery-item" data-category="urban">
+                        <img src="https://images.unsplash.com/photo-1449824913935-59a10b8d2000?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80" alt="City skyline at night" loading="lazy">
+                        <div class="gallery-overlay">
+                            <h3>City Lights</h3>
+                            <p>Urban architecture</p>
+                        </div>
+                    </div>
+                    <div class="gallery-item" data-category="portrait">
+                        <img src="https://images.unsplash.com/photo-1507591064344-4c6ce005b128?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80" alt="Smiling man in studio" loading="lazy">
+                        <div class="gallery-overlay">
+                            <h3>Studio Portrait</h3>
+                            <p>Professional lighting</p>
+                        </div>
+                    </div>
+                    <div class="gallery-item" data-category="landscape">
+                        <img src="https://images.unsplash.com/photo-1439066615861-d1af74d74000?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80" alt="Forest path in autumn" loading="lazy">
+                        <div class="gallery-overlay">
+                            <h3>Autumn Forest</h3>
+                            <p>Nature photography</p>
+                        </div>
+                    </div>
+                    <div class="gallery-item" data-category="wedding">
+                        <img src="https://images.unsplash.com/photo-1519741497674-611481863552?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80" alt="Bride preparing" loading="lazy">
+                        <div class="gallery-overlay">
+                            <h3>Bride Preparation</h3>
+                            <p>Candid wedding shot</p>
+                        </div>
+                    </div>
+                    <div class="gallery-item" data-category="urban">
+                        <img src="https://images.unsplash.com/photo-1477959858617-67f85cf4f1df?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80" alt="Modern building facade" loading="lazy">
+                        <div class="gallery-overlay">
+                            <h3>Modern Architecture</h3>
+                            <p>Urban design</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- About Section -->
+        <section id="about" class="about-section">
+            <div class="container">
+                <div class="about-grid">
+                    <div class="about-image">
+                        <img src="https://images.unsplash.com/photo-1554151228-14d9def656e4?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80" alt="Photographer holding camera" loading="lazy">
+                    </div>
+                    <div class="about-content">
+                        <h2 class="section-title">About Me</h2>
+                        <p class="about-text">Hi, I'm Alex Morgan, a professional photographer with over 10 years of experience capturing life's most precious moments. My passion lies in creating visual stories that evoke emotion and beauty.</p>
+                        <p class="about-text">I specialize in portrait, landscape, and wedding photography, using both natural light and studio setups to achieve the perfect shot. My work has been featured in several international publications.</p>
+                        <div class="about-details">
+                            <div class="detail">
+                                <i class="fas fa-camera"></i>
+                                <h3>Equipment</h3>
+                                <p>Canon EOS R5, Sony A7IV, Profoto lighting</p>
+                            </div>
+                            <div class="detail">
+                                <i class="fas fa-award"></i>
+                                <h3>Awards</h3>
+                                <p>2023 International Photography Award, 2022 LensCulture Portrait Prize</p>
+                            </div>
+                            <div class="detail">
+                                <i class="fas fa-globe"></i>
+                                <h3>Location</h3>
+                                <p>Based in New York, available worldwide</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact Section -->
+        <section id="contact" class="contact-section">
+            <div class="container">
+                <h2 class="section-title">Get In Touch</h2>
+                <p class="section-subtitle">Ready to create something amazing? Send me a message and I'll respond within 24 hours.</p>
+                <form class="contact-form" id="contact-form">
+                    <div class="form-group">
+                        <label for="name">Full Name *</label>
+                        <input type="text" id="name" name="name" required placeholder="Your name">
+                        <div class="error-message" id="name-error"></div>
+                    </div>
+                    <div class="form-group">
+                        <label for="email">Email Address *</label>
+                        <input type="email" id="email" name="email" required placeholder="you@example.com">
+                        <div class="error-message" id="email-error"></div>
+                    </div>
+                    <div class="form-group">
+                        <label for="subject">Subject</label>
+                        <input type="text" id="subject" name="subject" placeholder="Project inquiry">
+                    </div>
+                    <div class="form-group">
+                        <label for="message">Message *</label>
+                        <textarea id="message" name="message" rows="5" required placeholder="Tell me about your project..."></textarea>
+                        <div class="error-message" id="message-error"></div>
+                    </div>
+                    <button type="submit" class="btn btn-primary">Send Message</button>
+                    <div class="form-success" id="form-success">Thank you! Your message has been sent.</div>
+                </form>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-brand">
+                    <a href="#" class="logo">LensCraft</a>
+                    <p>Capturing beauty, one frame at a time.</p>
+                </div>
+                <div class="footer-links">
+                    <h3>Quick Links</h3>
+                    <ul>
+                        <li><a href="#home">Home</a></li>
+                        <li><a href="#gallery">Gallery</a></li>
+                        <li><a href="#about">About</a></li>
+                        <li><a href="#contact">Contact</a></li>
+                    </ul>
+                </div>
+                <div class="footer-social">
+                    <h3>Follow Me</h3>
+                    <div class="social-icons">
+                        <a href="#" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+                        <a href="#" aria-label="Twitter"><i class="fab fa-twitter"></i></a>
+                        <a href="#" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#" aria-label="Pinterest"><i class="fab fa-pinterest-p"></i></a>
+                    </div>
+                </div>
+                <div class="footer-newsletter">
+                    <h3>Stay Updated</h3>
+                    <p>Subscribe to my newsletter for latest work and tips.</p>
+                    <form class="newsletter-form">
+                        <input type="email" placeholder="Your email" required>
+                        <button type="submit" class="btn btn-small">Subscribe</button>
+                    </form>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; <span id="current-year">2025</span> LensCraft Photography. All rights reserved.</p>
+                <p><a href="#">Privacy Policy</a> | <a href="#">Terms of Service</a></p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Lightbox Modal -->
+    <div class="lightbox" id="lightbox">
+        <div class="lightbox-content">
+            <button class="lightbox-close" aria-label="Close lightbox">&times;</button>
+            <button class="lightbox-nav prev" aria-label="Previous image"><i class="fas fa-chevron-left"></i></button>
+            <button class="lightbox-nav next" aria-label="Next image"><i class="fas fa-chevron-right"></i></button>
+            <img src="" alt="" class="lightbox-image">
+            <div class="lightbox-caption">
+                <h3></h3>
+                <p></p>
+            </div>
+        </div>
+    </div>
+
+    <!-- Back to Top Button -->
+    <button class="back-to-top" aria-label="Back to top">
+        <i class="fas fa-arrow-up"></i>
+    </button>
+
+    <!-- Scripts -->
+    <script src="script.js"></script>
+</body>
+</html>
